@@ -1,0 +1,25 @@
+.network-map {
+  background: #252540;
+  border-radius: 10px;
+  padding: 2rem;
+  overflow-x: auto;
+}
+
+.network-map svg {
+  display: block;
+  margin: 0 auto;
+}
+
+.network-map text {
+  fill: #e0e0e0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.network-map circle {
+  transition: all 0.3s ease;
+}
+
+.network-map g:hover circle {
+  opacity: 0.4 !important;
+  transform: scale(1.1);
+}

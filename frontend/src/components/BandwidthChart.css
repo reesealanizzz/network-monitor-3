@@ -1,0 +1,78 @@
+.bandwidth-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bandwidth-bar-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.device-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.device-name {
+  font-weight: 600;
+  color: #e0e0e0;
+}
+
+.device-ip {
+  font-size: 0.85rem;
+  color: #8b8b9f;
+  font-family: 'Courier New', monospace;
+}
+
+.bandwidth-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.bar-label {
+  font-size: 1.2rem;
+  width: 20px;
+  text-align: center;
+}
+
+.bar-track {
+  flex: 1;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+  position: relative;
+}
+
+.bar-fill.download {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+.bar-fill.upload {
+  background: linear-gradient(90deg, #f093fb 0%, #f5576c 100%);
+}
+
+.bar-value {
+  min-width: 80px;
+  text-align: right;
+  font-size: 0.85rem;
+  color: #b0b0c0;
+  font-weight: 600;
+}

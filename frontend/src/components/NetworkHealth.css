@@ -1,0 +1,97 @@
+.network-health {
+  border-radius: 12px;
+  padding: 1.5rem;
+  background: #252540;
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+}
+
+.network-health.health-excellent {
+  border-color: #7ED321;
+}
+
+.network-health.health-good {
+  border-color: #F5A623;
+}
+
+.network-health.health-poor {
+  border-color: #F8E71C;
+}
+
+.network-health.health-critical {
+  border-color: #E94E77;
+}
+
+.health-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.health-header h2 {
+  margin: 0;
+}
+
+.health-status {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.health-status.excellent {
+  background: rgba(126, 211, 33, 0.2);
+  color: #7ED321;
+}
+
+.health-status.good {
+  background: rgba(245, 166, 35, 0.2);
+  color: #F5A623;
+}
+
+.health-status.poor {
+  background: rgba(248, 231, 28, 0.2);
+  color: #F8E71C;
+}
+
+.health-status.critical {
+  background: rgba(233, 78, 119, 0.2);
+  color: #E94E77;
+}
+
+.health-status.unknown {
+  background: rgba(139, 139, 159, 0.2);
+  color: #8b8b9f;
+}
+
+.health-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.health-metric {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.8rem;
+  background: rgba(102, 126, 234, 0.1);
+  border-radius: 8px;
+}
+
+.metric-icon {
+  font-size: 1.5rem;
+}
+
+.metric-label {
+  flex: 1;
+  color: #e0e0e0;
+  font-size: 0.9rem;
+}
+
+.metric-value {
+  font-weight: 600;
+  color: #7ED321;
+  font-size: 1rem;
+}

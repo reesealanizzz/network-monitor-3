@@ -1,0 +1,383 @@
+.device-card {
+  background: #252540;
+  border-radius: 10px;
+  padding: 1.2rem;
+  position: relative;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid rgba(102, 126, 234, 0.2);
+}
+
+.device-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(102, 126, 234, 0.3);
+}
+
+.device-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.8rem;
+  text-align: center;
+}
+
+.device-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.device-hostname {
+  font-size: 1.1rem;
+  color: #e0e0e0;
+  margin: 0;
+  font-weight: 600;
+}
+
+.device-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+}
+
+.detail-row .label {
+  color: #8b8b9f;
+  font-weight: 500;
+}
+
+.detail-row .value {
+  color: #b0b0c0;
+  font-family: 'Courier New', monospace;
+}
+
+.bandwidth-info {
+  margin-top: 0.8rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid rgba(102, 126, 234, 0.2);
+}
+
+.bandwidth-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+}
+
+.bandwidth-label {
+  color: #8b8b9f;
+}
+
+.bandwidth-value {
+  color: #7ED321;
+  font-weight: 600;
+}
+
+.status-indicator {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.status-indicator.active {
+  background: #7ED321;
+  box-shadow: 0 0 10px #7ED321;
+}
+
+.status-indicator.inactive {
+  background: #666;
+}
+
+/* Header Layout */
+.device-card-header {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.device-header-info {
+  flex: 1;
+}
+
+.hostname-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+/* Device Type Badge */
+.device-type-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.8rem;
+  background: rgba(102, 126, 234, 0.1);
+  border: 2px solid;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.badge-label {
+  color: #e0e0e0;
+  font-weight: 500;
+}
+
+.badge-confidence {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+/* Custom Label */
+.label-edit-section {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.label-input {
+  flex: 1;
+  padding: 0.4rem 0.8rem;
+  background: rgba(102, 126, 234, 0.1);
+  border: 1px solid rgba(102, 126, 234, 0.3);
+  border-radius: 5px;
+  color: #e0e0e0;
+  font-size: 0.85rem;
+}
+
+.label-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.btn-save, .btn-cancel {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-save {
+  background: #10b981;
+  color: white;
+}
+
+.btn-save:hover {
+  background: #059669;
+}
+
+.btn-cancel {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-cancel:hover {
+  background: #dc2626;
+}
+
+.custom-label {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  background: rgba(126, 211, 33, 0.15);
+  border-radius: 5px;
+  color: #7ED321;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+/* Open Ports Section */
+.open-ports-section {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(102, 126, 234, 0.2);
+}
+
+.section-title {
+  font-size: 0.9rem;
+  color: #e0e0e0;
+  margin: 0 0 0.8rem 0;
+  font-weight: 600;
+}
+
+.ports-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 0.5rem;
+}
+
+.port-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.5rem;
+  background: rgba(102, 126, 234, 0.15);
+  border: 1px solid rgba(102, 126, 234, 0.3);
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.port-badge:hover {
+  transform: scale(1.05);
+  border-color: #667eea;
+}
+
+.port-number {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #667eea;
+}
+
+.port-service {
+  font-size: 0.75rem;
+  color: #8b8b9f;
+  margin-top: 0.2rem;
+}
+
+.more-ports {
+  background: rgba(239, 68, 68, 0.15);
+  border-color: rgba(239, 68, 68, 0.3);
+  color: #ef4444;
+  justify-content: center;
+}
+
+/* Deep Scan Details */
+.scan-details {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: rgba(102, 126, 234, 0.08);
+  border: 1px solid rgba(102, 126, 234, 0.3);
+  border-radius: 8px;
+}
+
+.scan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+}
+
+.scan-header h4 {
+  margin: 0;
+  color: #e0e0e0;
+  font-size: 1rem;
+}
+
+.btn-close-details {
+  background: transparent;
+  border: none;
+  color: #8b8b9f;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.btn-close-details:hover {
+  color: #ef4444;
+}
+
+.scan-metric {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(102, 126, 234, 0.1);
+  font-size: 0.85rem;
+}
+
+.scan-metric:last-child {
+  border-bottom: none;
+}
+
+.scan-metric .metric-label {
+  color: #8b8b9f;
+  font-weight: 500;
+}
+
+.scan-metric .metric-value {
+  color: #e0e0e0;
+  font-family: 'Courier New', monospace;
+}
+
+.all-ports {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(102, 126, 234, 0.2);
+}
+
+.all-ports h5 {
+  margin: 0 0 0.8rem 0;
+  color: #e0e0e0;
+  font-size: 0.9rem;
+}
+
+.ports-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.4rem;
+}
+
+.port-item {
+  padding: 0.4rem 0.6rem;
+  background: rgba(102, 126, 234, 0.1);
+  border-radius: 5px;
+  font-size: 0.8rem;
+  color: #b0b0c0;
+  font-family: 'Courier New', monospace;
+}
+
+/* Action Buttons */
+.device-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(102, 126, 234, 0.2);
+}
+
+.btn-deep-scan,
+.btn-edit-label {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-deep-scan {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-deep-scan:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-deep-scan:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-edit-label {
+  background: rgba(126, 211, 33, 0.2);
+  color: #7ED321;
+  border: 1px solid #7ED321;
+}
+
+.btn-edit-label:hover {
+  background: rgba(126, 211, 33, 0.3);
+  transform: translateY(-2px);
+}

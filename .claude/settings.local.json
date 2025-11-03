@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/reesealaniz/Desktop/**)",
+      "Bash(unzip:*)",
+      "Bash(pip3 install:*)",
+      "Bash(python3:*)",
+      "Bash(lsof:*)",
+      "Bash(xargs kill -9)",
+      "Bash(curl:*)",
+      "Bash(chmod:*)",
+      "Bash(./start.sh)",
+      "Bash(cat:*)",
+      "Bash(npm start)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
